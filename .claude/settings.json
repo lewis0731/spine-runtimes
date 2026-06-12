@@ -1,0 +1,8 @@
+{
+  "notifications": {
+    "enabled": true,
+    "onPushComplete": true,
+    "onCommitComplete": true,
+    "pushMessage": "✅ 工作已完成！代碼已提交並推送到遠端分支。"
+  }
+}
